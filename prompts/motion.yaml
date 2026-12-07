@@ -1,0 +1,43 @@
+# 视频提示词库。dym prompt add 可以追加；也可以直接编辑本文件。
+# text 里用 image_1 指代首帧图片；可用占位 {aspect} {pose} {scene} {costume}
+# tags 填姿势分类或场景分类（站姿、坐姿、城市、自然…），any 表示通用
+
+- id: turn_and_smile
+  tags: [any]
+  text: >-
+    Animate image_1: she slowly turns her head toward the camera and gives a soft natural smile,
+    her hair and clothes move gently in a light breeze, the camera pushes in slowly.
+    Realistic natural motion, one continuous shot, no cuts. Soft ambient music, no dialogue.
+    In exactly {aspect} aspect ratio.
+
+- id: catwalk_toward_camera
+  tags: [站姿, 城市]
+  text: >-
+    Animate image_1: she starts walking confidently toward the camera like on a runway,
+    the outfit flows naturally with each step, the camera tracks backward smoothly at her eye level.
+    Realistic motion, one continuous shot. Upbeat fashion music, no dialogue.
+    In exactly {aspect} aspect ratio.
+
+- id: orbit_showcase
+  tags: [站姿]
+  text: >-
+    Animate image_1: she holds the pose and shifts her weight slightly while the camera slowly orbits
+    half way around her to show the outfit from the side, keeping her face consistent.
+    Smooth cinematic camera move, no cuts. Light ambient music, no dialogue.
+    In exactly {aspect} aspect ratio.
+
+- id: seated_glance
+  tags: [坐姿, 侧坐·鸭子坐, 室内]
+  text: >-
+    Animate image_1: she stays seated, tucks her hair behind her ear, then looks up at the camera and smiles,
+    subtle breathing and natural blinking, the camera slowly drifts closer.
+    Realistic motion, one continuous shot. Calm lo-fi music, no dialogue.
+    In exactly {aspect} aspect ratio.
+
+- id: nature_breeze
+  tags: [自然]
+  text: >-
+    Animate image_1: a gentle wind blows through the scene, leaves and grass sway, her hair and clothes
+    flutter, she closes her eyes for a moment then smiles at the camera, the camera slowly pulls back.
+    Realistic motion, one continuous shot. Soft acoustic music, no dialogue.
+    In exactly {aspect} aspect ratio.
