@@ -1,0 +1,35 @@
+# 配方示例：春季街拍。复制一份改条件就是新配方。
+# 槽位名可选：portraits(人物) poses(姿势) costumes(服装) hair(发型) expressions(表情)
+#            scenes(场景) lights(光影) props(道具) anime dynasties furniture depths
+# 每个槽位的筛选条件（都可省略，省略 = 整个图库随机）：
+#   cat: [分类…]          按网站分类筛选
+#   where: {字段: [值…]}   按任意字段筛选，如 portraits 的 len: [长发]
+#   kw: [关键词…]          描述里包含任一关键词
+#   ids: [id…] / exclude: [id…]
+#   angle: random | 正面 | 侧面 | 0   姿势/场景的视角
+#   ref: true             把这张素材图作为参考图传给 Muse（最多 9 张）
+
+name: spring_street
+count: 5
+character: "a young East Asian woman in her early twenties, slim build, natural makeup"
+style: "photorealistic fashion street photo, shot on a full-frame camera, 50mm lens, high detail, natural skin texture"
+
+slots:
+  portraits:
+    where: {len: [长发]}
+    ref: true            # 用人物图锁定脸
+  poses:
+    cat: [站姿]
+    angle: 正面
+    ref: true            # 用姿势图锁定动作
+  costumes:
+    cat: [春季]
+    ref: true            # 用服装图锁定穿搭
+  scenes:
+    cat: [城市]
+  lights:
+    cat: [时段]
+  expressions:
+    cat: [开心]
+
+caption: "春日穿搭｜{costumes} #穿搭 #春季穿搭 #ootd #AI写真"
