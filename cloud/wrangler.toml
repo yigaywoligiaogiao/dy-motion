@@ -1,0 +1,46 @@
+# dy-motion 云端控制台（Cloudflare Workers + D1 + R2 + Cron）
+# 推送 main 后由 GitHub Actions 自动部署（.github/workflows/deploy-cloud.yml）
+name = "dy-motion"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+account_id = "f7e10c2b27dd8b679e8d2dbfb908a122"
+
+# 只用自定义域名访问，不开放 *.workers.dev 和预览地址（都在 Access 保护之外）
+workers_dev = false
+preview_urls = false
+routes = [{ pattern = "dy-motion.karbutack.com", custom_domain = true }]
+
+[build]
+command = "node scripts/build-seed.mjs"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true   # 页面也先经过 Worker 校验登录
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dy-motion"
+database_id = "9efa482a-b051-48b3-9dc5-c0ad7d72b90a"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "dy-motion-media"
+
+[triggers]
+crons = ["* * * * *"]   # 每分钟推进一次生成任务
+
+[vars]
+ACCESS_TEAM_DOMAIN = "karbutack.cloudflareaccess.com"
+ACCESS_AUD = "420ff5af6ec2d7a74cb38357f05e34d17c678ad92318f14cb92a1a2f1b8a40e5"
+ALLOWED_EMAILS = "leeloud1994@gmail.com"
+USEAPI_BASE = "https://api.useapi.net/v1/muse"
+MAX_RUNNING = "2"          # 同时进行的 Muse 任务数
+JOB_TIMEOUT_MIN = "20"     # 单个任务超过多少分钟算失败
+VIDEO_ASPECT = "9:16"
+# MUSE_EMAIL = ""          # 绑定了多个 Muse 账号时填要用的那个；只有一个可以不填
+# 密钥 USEAPI_TOKEN 用 `npx wrangler secret put USEAPI_TOKEN` 设置，不写在这里
+
+[observability]
+enabled = true

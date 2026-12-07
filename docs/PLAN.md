@@ -21,7 +21,7 @@
 
 ## 已确认的约束
 
-- 运行在用户自己的 Windows 电脑上
+- 命令行版运行在用户自己的 Windows 电脑上；云端控制台运行在 Cloudflare
 - MuseAI 网页版，美国区账号
 - **生成后必须人工审核，审核通过才发布**
 
@@ -57,6 +57,13 @@ recipes/*.yaml                                       prompts/motion.yaml
 - [x] 视频提示词库 + 按姿势/场景自动匹配 + `dym prompt add`
 - [x] 本地审核页、approve/reject、导出待发布（视频 + 文案 + manifest）
 - [x] 失败记录与重试、离线测试
+
+### 云端控制台（已完成，2026-12）
+- [x] 网页控制台 dy-motion.karbutack.com：选配方、预览、发起生成、看进度、审核图片和视频、改文案、下载、标记已发布（替代三期的“本地网页应用”）
+- [x] Cloudflare Workers + D1 + R2 + Cron 每分钟轮询 useapi.net，电脑关机也能继续生成
+- [x] Cloudflare Access 只允许本人邮箱登录，Worker 二次校验
+- [x] 推送 main 自动测试并部署（GitHub Actions）
+- [x] 命令行版保留，两种方式并存；组合与提示词逻辑两边逐字一致（CI 检查）
 
 ### 二期
 - [ ] AI 看图写视频提示词：把生成的图片和提示词库示例交给 Muse 对话（POST /chats）或其他大模型，生成更贴合画面的动作/运镜描述，作为提示词库之外的补充

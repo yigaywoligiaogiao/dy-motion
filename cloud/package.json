@@ -1,0 +1,17 @@
+{
+  "name": "dy-motion-cloud",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-seed.mjs",
+    "test": "node scripts/build-seed.mjs && node --test test/unit.test.mjs",
+    "test:e2e": "node test/e2e.mjs",
+    "dev": "wrangler dev --local --test-scheduled",
+    "migrate": "wrangler d1 migrations apply dy-motion --remote",
+    "deploy": "wrangler d1 migrations apply dy-motion --remote && wrangler deploy"
+  },
+  "devDependencies": {
+    "js-yaml": "^4.1.0",
+    "wrangler": "^4.171.0"
+  }
+}

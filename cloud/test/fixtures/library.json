@@ -1,0 +1,595 @@
+{
+ "portraits": [
+  {
+   "id": "f000fa12e8d",
+   "no": "F817",
+   "sec": "正脸",
+   "len": "长发",
+   "st": "",
+   "ti": "长发 · 正脸",
+   "zh": "一位亚洲年轻女性，长发，正面半身肖像，浅灰纯色背景，柔和均匀的光线。作为人物面部参考，保持五官和脸型一致。",
+   "en": "young Asian woman, long hair, front-facing head-and-shoulders portrait, plain light grey background, soft even lighting, consistent facial features, face reference",
+   "ja": "ロング",
+   "t": "r/t/f000fa12e8d.webp",
+   "m": "r/m/f000fa12e8d.webp",
+   "i": "r/m/f000fa12e8d.webp",
+   "o": "o/r/f000fa12e8d.png",
+   "w": 1122,
+   "h": 1402,
+   "rc": 8
+  },
+  {
+   "id": "f002475397d",
+   "no": "F818",
+   "sec": "正脸",
+   "len": "长发",
+   "st": "",
+   "ti": "长发 · 正脸",
+   "zh": "一位亚洲年轻女性，长发，正面半身肖像，浅灰纯色背景，柔和均匀的光线。作为人物面部参考，保持五官和脸型一致。",
+   "en": "young Asian woman, long hair, front-facing head-and-shoulders portrait, plain light grey background, soft even lighting, consistent facial features, face reference",
+   "ja": "ロング",
+   "t": "r/t/f002475397d.webp",
+   "m": "r/m/f002475397d.webp",
+   "i": "r/m/f002475397d.webp",
+   "o": "o/r/f002475397d.png",
+   "w": 1122,
+   "h": 1402,
+   "rc": 1
+  },
+  {
+   "id": "f014adf6c53",
+   "no": "F819",
+   "sec": "正脸",
+   "len": "长发",
+   "st": "",
+   "ti": "长发 · 正脸",
+   "zh": "一位亚洲年轻女性，长发，正面半身肖像，浅灰纯色背景，柔和均匀的光线。作为人物面部参考，保持五官和脸型一致。",
+   "en": "young Asian woman, long hair, front-facing head-and-shoulders portrait, plain light grey background, soft even lighting, consistent facial features, face reference",
+   "ja": "ロング",
+   "t": "r/t/f014adf6c53.webp",
+   "m": "r/m/f014adf6c53.webp",
+   "i": "r/m/f014adf6c53.webp",
+   "o": "o/r/f014adf6c53.png",
+   "w": 1122,
+   "h": 1402
+  },
+  {
+   "id": "f71f980dde3",
+   "no": "F001",
+   "sec": "正脸",
+   "len": "短发",
+   "st": "",
+   "ti": "短发 · 正脸",
+   "zh": "一位亚洲年轻女性，短发，正面半身肖像，浅灰纯色背景，柔和均匀的光线。作为人物面部参考，保持五官和脸型一致。",
+   "en": "young Asian woman, short hair, front-facing head-and-shoulders portrait, plain light grey background, soft even lighting, consistent facial features, face reference",
+   "ja": "ショート",
+   "t": "r/t/f71f980dde3.webp",
+   "m": "r/m/f71f980dde3.webp",
+   "i": "r/m/f71f980dde3.webp",
+   "o": "o/r/f71f980dde3.png",
+   "w": 1122,
+   "h": 1402,
+   "rk": 1,
+   "rc": 1
+  },
+  {
+   "id": "f009cba9893",
+   "no": "F002",
+   "sec": "正脸",
+   "len": "短发",
+   "st": "收腰短发（后颈留长·空气刘海）",
+   "ti": "收腰短发（后颈留长·空气刘海）",
+   "zh": "一位亚洲年轻女性，短发，收腰短发（后颈留长·空气刘海），正面半身肖像，浅灰纯色背景，柔和均匀的光线。作为人物面部参考，保持五官和脸型一致。",
+   "en": "young Asian woman, short hair, layered short hair with longer nape, see-through bangs, front-facing head-and-shoulders portrait, plain light grey background, soft even lighting, consistent facial features, face reference",
+   "ja": "くびれショート（襟足長め・シースルーバング）",
+   "t": "r/t/f009cba9893.webp",
+   "m": "r/m/f009cba9893.webp",
+   "i": "r/m/f009cba9893.webp",
+   "o": "o/r/f009cba9893.png",
+   "w": 1122,
+   "h": 1402
+  }
+ ],
+ "poses": [
+  {
+   "id": "full_single_P015",
+   "no": "P015",
+   "line": "全身·标准",
+   "cat": "站姿",
+   "ja": "立ち・コントラポスト腰に手",
+   "zh": "站姿·对立式手叉腰",
+   "en": "standing contrapposto, hand on hip",
+   "lineEn": "full body, solo",
+   "angles": [
+    {
+     "zh": "正面",
+     "en": "front view",
+     "t": "p/t/full_single_P015_front.webp",
+     "i": "p/i/full_single_P015_front.webp",
+     "o": "o/p/full_single_P015_front.png"
+    },
+    {
+     "zh": "俯拍",
+     "en": "high angle, from above",
+     "t": "p/t/full_single_P015_high.webp",
+     "i": "p/i/full_single_P015_high.webp",
+     "o": "o/p/full_single_P015_high.png"
+    },
+    {
+     "zh": "仰拍",
+     "en": "low angle, from below",
+     "t": "p/t/full_single_P015_low.webp",
+     "i": "p/i/full_single_P015_low.webp",
+     "o": "o/p/full_single_P015_low.png"
+    },
+    {
+     "zh": "侧面",
+     "en": "side view",
+     "t": "p/t/full_single_P015_side.webp",
+     "i": "p/i/full_single_P015_side.webp",
+     "o": "o/p/full_single_P015_side.png"
+    },
+    {
+     "zh": "斜侧",
+     "en": "three-quarter view",
+     "t": "p/t/full_single_P015_diag.webp",
+     "i": "p/i/full_single_P015_diag.webp",
+     "o": "o/p/full_single_P015_diag.png"
+    }
+   ]
+  },
+  {
+   "id": "full_single_P016",
+   "no": "P016",
+   "line": "全身·标准",
+   "cat": "站姿",
+   "ja": "立ち・両手で髪をかき上げ",
+   "zh": "站姿·双手撩发",
+   "en": "standing, both hands sweeping hair up",
+   "lineEn": "full body, solo",
+   "angles": [
+    {
+     "zh": "正面",
+     "en": "front view",
+     "t": "p/t/full_single_P016_front.webp",
+     "i": "p/i/full_single_P016_front.webp",
+     "o": "o/p/full_single_P016_front.png"
+    },
+    {
+     "zh": "俯拍",
+     "en": "high angle, from above",
+     "t": "p/t/full_single_P016_high.webp",
+     "i": "p/i/full_single_P016_high.webp",
+     "o": "o/p/full_single_P016_high.png"
+    },
+    {
+     "zh": "仰拍",
+     "en": "low angle, from below",
+     "t": "p/t/full_single_P016_low.webp",
+     "i": "p/i/full_single_P016_low.webp",
+     "o": "o/p/full_single_P016_low.png"
+    },
+    {
+     "zh": "侧面",
+     "en": "side view",
+     "t": "p/t/full_single_P016_side.webp",
+     "i": "p/i/full_single_P016_side.webp",
+     "o": "o/p/full_single_P016_side.png"
+    },
+    {
+     "zh": "斜侧",
+     "en": "three-quarter view",
+     "t": "p/t/full_single_P016_diag.webp",
+     "i": "p/i/full_single_P016_diag.webp",
+     "o": "o/p/full_single_P016_diag.png"
+    }
+   ]
+  },
+  {
+   "id": "full_single_P001",
+   "no": "P001",
+   "line": "全身·标准",
+   "cat": "坐姿",
+   "ja": "仰け反り座り・片膝立て",
+   "zh": "后仰坐·单膝立起",
+   "en": "sitting leaning back, one knee raised",
+   "lineEn": "full body, solo",
+   "angles": [
+    {
+     "zh": "正面",
+     "en": "front view",
+     "t": "p/t/full_single_P001_front.webp",
+     "i": "p/i/full_single_P001_front.webp",
+     "o": "o/p/full_single_P001_front.png"
+    },
+    {
+     "zh": "俯拍",
+     "en": "high angle, from above",
+     "t": "p/t/full_single_P001_high.webp",
+     "i": "p/i/full_single_P001_high.webp",
+     "o": "o/p/full_single_P001_high.png"
+    },
+    {
+     "zh": "仰拍",
+     "en": "low angle, from below",
+     "t": "p/t/full_single_P001_low.webp",
+     "i": "p/i/full_single_P001_low.webp",
+     "o": "o/p/full_single_P001_low.png"
+    },
+    {
+     "zh": "侧面",
+     "en": "side view",
+     "t": "p/t/full_single_P001_side.webp",
+     "i": "p/i/full_single_P001_side.webp",
+     "o": "o/p/full_single_P001_side.png"
+    },
+    {
+     "zh": "斜侧",
+     "en": "three-quarter view",
+     "t": "p/t/full_single_P001_diag.webp",
+     "i": "p/i/full_single_P001_diag.webp",
+     "o": "o/p/full_single_P001_diag.png"
+    }
+   ]
+  },
+  {
+   "id": "full_single_P002",
+   "no": "P002",
+   "line": "全身·标准",
+   "cat": "坐姿",
+   "ja": "片手支え・脚前方流し",
+   "zh": "单手支撑·双腿前伸",
+   "en": "propped on one hand, legs swept forward",
+   "lineEn": "full body, solo",
+   "angles": [
+    {
+     "zh": "正面",
+     "en": "front view",
+     "t": "p/t/full_single_P002_front.webp",
+     "i": "p/i/full_single_P002_front.webp",
+     "o": "o/p/full_single_P002_front.png"
+    },
+    {
+     "zh": "俯拍",
+     "en": "high angle, from above",
+     "t": "p/t/full_single_P002_high.webp",
+     "i": "p/i/full_single_P002_high.webp",
+     "o": "o/p/full_single_P002_high.png"
+    },
+    {
+     "zh": "仰拍",
+     "en": "low angle, from below",
+     "t": "p/t/full_single_P002_low.webp",
+     "i": "p/i/full_single_P002_low.webp",
+     "o": "o/p/full_single_P002_low.png"
+    },
+    {
+     "zh": "侧面",
+     "en": "side view",
+     "t": "p/t/full_single_P002_side.webp",
+     "i": "p/i/full_single_P002_side.webp",
+     "o": "o/p/full_single_P002_side.png"
+    },
+    {
+     "zh": "斜侧",
+     "en": "three-quarter view",
+     "t": "p/t/full_single_P002_diag.webp",
+     "i": "p/i/full_single_P002_diag.webp",
+     "o": "o/p/full_single_P002_diag.png"
+    }
+   ]
+  }
+ ],
+ "costumes": [
+  {
+   "id": "SPR-0001",
+   "cat": "春季",
+   "catEn": "spring",
+   "kw": "ivory frill knit denim mini skirt coat socks white sneakers",
+   "zh": "外穿大衣，下身配象牙白荷叶边针织牛仔短裙，配袜子，脚踩白色运动鞋。",
+   "en": "spring outfit, ivory frill knit denim mini skirt, coat, socks, white sneakers",
+   "ti": "大衣 + 荷叶边针织牛仔短裙",
+   "t": "c/t/SPR-0001.webp",
+   "m": "c/m/SPR-0001.webp",
+   "i": "c/i/SPR-0001.webp",
+   "o": "o/c/SPR-0001.png"
+  },
+  {
+   "id": "SPR-0002",
+   "cat": "春季",
+   "catEn": "spring",
+   "kw": "yellow floral camisole cardigan pink pleated mini skirt coat ivory",
+   "zh": "内搭黄色碎花吊带，外穿开衫与象牙白大衣，配粉色百褶短裙。",
+   "en": "spring outfit, yellow floral camisole, cardigan, pink pleated mini skirt, ivory coat",
+   "ti": "开衫 + 粉色百褶短裙",
+   "t": "c/t/SPR-0002.webp",
+   "m": "c/m/SPR-0002.webp",
+   "i": "c/i/SPR-0002.webp",
+   "o": "o/c/SPR-0002.png"
+  },
+  {
+   "id": "SPR-0003",
+   "cat": "春季",
+   "catEn": "spring",
+   "kw": "cream blouse ribbon ivory mini skirt shorts jacket beige tights",
+   "zh": "内搭奶油色衬衫，外穿夹克，配象牙白短裙裤，腿上是米色连裤袜，蝴蝶结作点缀。",
+   "en": "spring outfit, cream blouse, ribbon, ivory mini skirt, shorts, jacket, beige tights",
+   "ti": "夹克 + 象牙白短裙裤",
+   "t": "c/t/SPR-0003.webp",
+   "m": "c/m/SPR-0003.webp",
+   "i": "c/i/SPR-0003.webp",
+   "o": "o/c/SPR-0003.png"
+  },
+  {
+   "id": "SUM-0162",
+   "cat": "夏季",
+   "catEn": "summer",
+   "kw": "white shirt black shorts socks tights loafers mini bag silver",
+   "zh": "上身是白色衬衣，下装是黑色短裤，搭配袜子与连裤袜，脚踩乐福鞋，配银色手提包。",
+   "en": "summer outfit, white shirt, black shorts, socks, tights, loafers, silver bag",
+   "ti": "白色衬衣 + 黑色短裤",
+   "t": "c/t/SUM-0162.webp",
+   "m": "c/m/SUM-0162.webp",
+   "i": "c/i/SUM-0162.webp",
+   "o": "o/c/SUM-0162.png"
+  },
+  {
+   "id": "SUM-0163",
+   "cat": "夏季",
+   "catEn": "summer",
+   "kw": "brown knit camisole midi dress black shirt jacket sandals bag",
+   "zh": "穿中长连衣裙，内搭棕色针织吊带与黑色衬衣，外披夹克，穿凉鞋，再加手提包。",
+   "en": "summer outfit, brown knit camisole, midi dress, black shirt, jacket, sandals, bag",
+   "ti": "中长连衣裙 + 夹克",
+   "t": "c/t/SUM-0163.webp",
+   "m": "c/m/SUM-0163.webp",
+   "i": "c/i/SUM-0163.webp",
+   "o": "o/c/SUM-0163.png"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "E017",
+   "cat": "城市",
+   "ti": "十字路口斑马线（白天）",
+   "zh": "十字路口斑马线（白天）",
+   "en": "a wide city street seen from the middle of a zebra crossing, the road completely empty of cars, bicycles and people, white crossing stripes running away from the camera to the far pavement, generic six-storey office and apartment buildings with plain facades lining the left and right sides, traffic lights on plain grey poles at the far corners, plain street trees along both pavements, a vanishing view of more generic buildings with no recognisable skyline, and an empty patch of crossing stripes in the centre about 4 metres from the camera",
+   "ja": "交差点の横断歩道（昼）",
+   "line": "街道",
+   "lineEn": "Streets",
+   "no": "E017",
+   "angles": [
+    {
+     "zh": "俯视",
+     "en": "high angle, from above",
+     "t": "s/t/E017_above.webp",
+     "i": "s/i/E017_above.webp",
+     "o": "o/s/E017_above.webp"
+    },
+    {
+     "zh": "仰视",
+     "en": "low angle, from below",
+     "t": "s/t/E017_below.webp",
+     "i": "s/i/E017_below.webp",
+     "o": "o/s/E017_below.webp"
+    },
+    {
+     "zh": "平视",
+     "en": "eye-level view",
+     "t": "s/t/E017_eye.webp",
+     "i": "s/i/E017_eye.webp",
+     "o": "o/s/E017_eye.webp"
+    }
+   ],
+   "light": "Clear midday sun, blue sky, crisp short shadows from the buildings on the right"
+  },
+  {
+   "id": "E018",
+   "cat": "城市",
+   "ti": "十字路口斑马线（雨夜）",
+   "zh": "十字路口斑马线（雨夜）",
+   "en": "a wide city street seen from the middle of a zebra crossing, the road completely empty of cars, bicycles and people, white crossing stripes running away from the camera to the far pavement, generic six-storey office and apartment buildings with plain facades lining the left and right sides, traffic lights on plain grey poles at the far corners, plain street trees along both pavements, a vanishing view of more generic buildings with no recognisable skyline, and an empty patch of crossing stripes in the centre about 4 metres from the camera",
+   "ja": "交差点の横断歩道（雨の夜）",
+   "line": "街道",
+   "lineEn": "Streets",
+   "no": "E018",
+   "angles": [
+    {
+     "zh": "俯视",
+     "en": "high angle, from above",
+     "t": "s/t/E018_above.webp",
+     "i": "s/i/E018_above.webp",
+     "o": "o/s/E018_above.webp"
+    },
+    {
+     "zh": "平视",
+     "en": "eye-level view",
+     "t": "s/t/E018_eye.webp",
+     "i": "s/i/E018_eye.webp",
+     "o": "o/s/E018_eye.webp"
+    }
+   ],
+   "light": "Rainy night, the wet asphalt reflecting street lamps and the red and green of the traffic lights, fine rain visible against the lamps"
+  },
+  {
+   "id": "E029",
+   "cat": "自然",
+   "ti": "林间小路（夏日）",
+   "zh": "林间小路（夏日）",
+   "en": "a temperate mixed forest of tall beech and oak trees, a packed-earth footpath about two metres wide running straight from the camera into the far distance, thick trunks and green undergrowth of ferns along the left and right edges, the canopy closing overhead with gaps of sky, the path fading into green depth far ahead, and a clear walkable stretch of bare earth path in the centre about 4 metres from the camera",
+   "ja": "森の小道（夏の昼）",
+   "line": "森林与花木",
+   "lineEn": "Forests & Groves",
+   "no": "E029",
+   "angles": [
+    {
+     "zh": "俯视",
+     "en": "high angle, from above",
+     "t": "s/t/E029_above.webp",
+     "i": "s/i/E029_above.webp",
+     "o": "o/s/E029_above.webp"
+    },
+    {
+     "zh": "仰视",
+     "en": "low angle, from below",
+     "t": "s/t/E029_below.webp",
+     "i": "s/i/E029_below.webp",
+     "o": "o/s/E029_below.webp"
+    },
+    {
+     "zh": "平视",
+     "en": "eye-level view",
+     "t": "s/t/E029_eye.webp",
+     "i": "s/i/E029_eye.webp",
+     "o": "o/s/E029_eye.webp"
+    }
+   ],
+   "light": "Summer midday, bright sun filtering through the canopy in dappled patches on the path, deep green leaves"
+  }
+ ],
+ "lights": [
+  {
+   "id": "L002",
+   "cat": "时段",
+   "ti": "日出侧光（标准）",
+   "zh": "日出侧光（标准）",
+   "en": "the sun just above the horizon at image-left, 5 degrees high, warm orange direct light raking across the mannequin from its right side, very long cast shadow stretching to image-right across the ground, cool blue sky fill on the shadow side",
+   "ja": "日の出（標準）",
+   "line": "日出日落",
+   "lineEn": "Sunrise & Sunset",
+   "no": "L002",
+   "angles": [
+    {
+     "zh": "正面",
+     "en": "front view",
+     "t": "l/t/L002_front.webp",
+     "i": "l/i/L002_front.webp",
+     "o": "o/l/L002_front.webp"
+    }
+   ],
+   "setting": "standing on a large open pale concrete plaza with nothing around it for 30 metres, flat horizon and open sky behind"
+  },
+  {
+   "id": "L004",
+   "cat": "时段",
+   "ti": "正午顶光（标准）",
+   "zh": "正午顶光（标准）",
+   "en": "midday sun almost straight overhead, hard white light, short dark shadow pooled directly under the mannequin's feet, deep shadows under the head's brow line, chin and arms, bright top of the head and shoulders, about 5500 K",
+   "ja": "正午のトップライト（標準）",
+   "line": "白天",
+   "lineEn": "Daytime",
+   "no": "L004",
+   "angles": [
+    {
+     "zh": "正面",
+     "en": "front view",
+     "t": "l/t/L004_front.webp",
+     "i": "l/i/L004_front.webp",
+     "o": "o/l/L004_front.webp"
+    },
+    {
+     "zh": "斜侧",
+     "en": "three-quarter view",
+     "t": "l/t/L004_diag.webp",
+     "i": "l/i/L004_diag.webp",
+     "o": "o/l/L004_diag.webp"
+    },
+    {
+     "zh": "侧面",
+     "en": "side view",
+     "t": "l/t/L004_side.webp",
+     "i": "l/i/L004_side.webp",
+     "o": "o/l/L004_side.webp"
+    }
+   ],
+   "setting": "standing on a large open pale concrete plaza with nothing around it for 30 metres, flat horizon and open sky behind"
+  },
+  {
+   "id": "L005",
+   "cat": "时段",
+   "ti": "午后侧光（标准）",
+   "zh": "午后侧光（标准）",
+   "en": "mid-afternoon sun 30 degrees high from image-right and slightly behind the mannequin, warm-neutral light about 4800 K, the mannequin's left edge lit and most of the front in soft shadow, shadow falling forward toward the camera and to image-left",
+   "ja": "午後の光（標準）",
+   "line": "白天",
+   "lineEn": "Daytime",
+   "no": "L005",
+   "angles": [
+    {
+     "zh": "正面",
+     "en": "front view",
+     "t": "l/t/L005_front.webp",
+     "i": "l/i/L005_front.webp",
+     "o": "o/l/L005_front.webp"
+    }
+   ],
+   "setting": "standing on a large open pale concrete plaza with nothing around it for 30 metres, flat horizon and open sky behind"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "angry-024",
+   "cat": "愤怒",
+   "ti": "怒视",
+   "zh": "从压低的眉毛下怒视，嘴唇紧抿",
+   "en": "an angry glare from under lowered brows, the lips pressed tight",
+   "ja": "Glare",
+   "line": "愤怒",
+   "lineEn": "angry",
+   "no": "angry-024",
+   "angles": [
+    {
+     "zh": "正面",
+     "en": "front view",
+     "t": "e/t/angry-024_front.webp",
+     "i": "e/i/angry-024_front.webp",
+     "o": "o/e/angry-024_front.webp"
+    },
+    {
+     "zh": "3/4 侧",
+     "en": "three-quarter view",
+     "t": "e/t/angry-024_tq.webp",
+     "i": "e/i/angry-024_tq.webp",
+     "o": "o/e/angry-024_tq.webp"
+    }
+   ],
+   "emo": "愤怒",
+   "emoEn": "angry",
+   "int": "含蓄",
+   "intEn": "subtle",
+   "code": "1WloAAAAAAAAAAAAAAAAAAAAAAAAoKAAAAAAAAAAAAAAAAAAAADIyAAAAAAAAAAAAAAAAAAAA-AA"
+  },
+  {
+   "id": "angry-025",
+   "cat": "愤怒",
+   "ti": "怒吼",
+   "zh": "愤怒地喊叫，嘴张大露出牙齿，眉毛用力压低",
+   "en": "shouting in anger, the mouth wide open showing the teeth, the brows drawn down hard",
+   "ja": "Shouting",
+   "line": "愤怒",
+   "lineEn": "angry",
+   "no": "angry-025",
+   "angles": [
+    {
+     "zh": "正面",
+     "en": "front view",
+     "t": "e/t/angry-025_front.webp",
+     "i": "e/i/angry-025_front.webp",
+     "o": "o/e/angry-025_front.webp"
+    },
+    {
+     "zh": "3/4 侧",
+     "en": "three-quarter view",
+     "t": "e/t/angry-025_tq.webp",
+     "i": "e/i/angry-025_tq.webp",
+     "o": "o/e/angry-025_tq.webp"
+    }
+   ],
+   "emo": "愤怒",
+   "emoEn": "angry",
+   "int": "强烈",
+   "intEn": "strong",
+   "code": "1ZGQAAAAAAAAAAAAAAAAAAAAAAAAAAB4eAABGAAAAAAAAAAAyMgAAAAAAAAAAAAAoKDw8PDwABAA"
+  }
+ ]
+}

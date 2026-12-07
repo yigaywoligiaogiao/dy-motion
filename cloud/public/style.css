@@ -1,0 +1,50 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,"Microsoft YaHei","PingFang SC",sans-serif;background:#111;color:#e8e8e8;font-size:14px}
+header{display:flex;align-items:center;gap:16px;padding:10px 20px;background:#181818;border-bottom:1px solid #2a2a2a;position:sticky;top:0;z-index:5;flex-wrap:wrap}
+h1{font-size:18px;margin:0}h1 small{color:#888;font-weight:normal}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{background:none;border:0;color:#aaa;padding:8px 12px;border-radius:6px;cursor:pointer;font-size:14px}
+nav button.on{background:#2b2b2b;color:#fff}
+#me{margin-left:auto;color:#777;font-size:12px}
+.badge:not(:empty){background:#e5484d;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:2px}
+main{padding:16px 20px;max-width:1400px;margin:0 auto}
+.tab{display:none}.tab.on{display:block}
+.panel{background:#1a1a1a;border:1px solid #2a2a2a;border-radius:10px;padding:14px;margin-bottom:16px}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:6px 0}
+label{color:#bbb}label.chk{display:flex;gap:6px;align-items:center}
+input,select,textarea{background:#0f0f0f;color:#eee;border:1px solid #333;border-radius:6px;padding:6px 8px;font:inherit}
+input[type=number]{width:80px}
+textarea{width:100%;font-family:ui-monospace,Consolas,monospace;font-size:13px}
+#c-yaml{min-height:460px}
+button{background:#2b2b2b;color:#eee;border:1px solid #3a3a3a;border-radius:6px;padding:6px 12px;cursor:pointer;font:inherit}
+button:hover{background:#353535}button.primary{background:#2f6fed;border-color:#2f6fed;color:#fff}
+button.ok{background:#1f7a3f;border-color:#1f7a3f}button.bad{background:#5a2323;border-color:#7a2a2a}
+button:disabled{opacity:.5;cursor:default}
+.msg{color:#9cf}.msg.err{color:#ff8080}
+.hint{color:#888;font-size:12px}
+h3{margin:22px 0 10px;font-size:15px}h3 small{color:#777;font-weight:normal;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:14px}
+.card{background:#1a1a1a;border:1px solid #2a2a2a;border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.card h4{margin:0;font-size:14px;display:flex;justify-content:space-between}.card h4 small{color:#888;font-weight:normal}
+.media{display:flex;gap:8px}.media img,.media video{width:50%;border-radius:6px;background:#000;aspect-ratio:9/16;object-fit:cover}
+.media.single img,.media.single video{width:100%;max-height:560px;object-fit:contain}
+.sum{color:#bbb;font-size:12px}
+pre{white-space:pre-wrap;word-break:break-word;font-size:12px;color:#bbb;margin:4px 0}
+details summary{cursor:pointer;color:#9a9a9a;font-size:12px}
+.thumbs{display:flex;gap:6px;flex-wrap:wrap}.thumbs figure{margin:0;width:84px;text-align:center;font-size:11px;color:#aaa}
+.thumbs img{width:84px;height:110px;object-fit:cover;border-radius:4px;background:#000}
+.thumbs figure.ref img{outline:2px solid #2f6fed}
+.counts{display:flex;gap:8px;flex-wrap:wrap}.counts span{background:#222;border-radius:6px;padding:4px 10px}.counts b{color:#fff}
+.list{display:flex;flex-direction:column;gap:6px}
+.li{background:#1a1a1a;border:1px solid #2a2a2a;border-radius:8px;padding:8px 10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.li .grow{flex:1;min-width:200px}.li.sel{border-color:#2f6fed}
+.st{font-size:11px;padding:2px 6px;border-radius:4px;background:#333}
+.st.failed{background:#5a2323}.st.approved{background:#1f5a33}.st.published{background:#234a6a}.st.video_done,.st.image_done{background:#5a4a1f}
+.logs{font-family:ui-monospace,Consolas,monospace;font-size:12px;color:#aaa;background:#0c0c0c;border-radius:8px;padding:8px;max-height:400px;overflow:auto}
+.logs .warn{color:#e7c35a}.logs .error{color:#ff8080}
+#banner div{padding:10px 20px;background:#3a2f12;color:#f3d27a;border-bottom:1px solid #5a4a1f}
+#banner div.err{background:#3a1515;color:#ffb0b0}
+.split{display:flex;gap:16px}.split .side{width:240px;display:flex;flex-direction:column;gap:8px}.split .main{flex:1}
+.cap{width:100%;min-height:60px}
+dialog{background:#1a1a1a;color:#eee;border:1px solid #333;border-radius:10px;max-width:800px}
+@media (max-width:700px){.split{flex-direction:column}.split .side{width:auto}.grid{grid-template-columns:1fr}}

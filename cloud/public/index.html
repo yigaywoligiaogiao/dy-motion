@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dy-motion 控制台</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>dy-motion <small>控制台</small></h1>
+  <nav id="tabs">
+    <button data-tab="generate" class="on">生成</button>
+    <button data-tab="progress">进度</button>
+    <button data-tab="review">审核 <span class="badge" id="b-review"></span></button>
+    <button data-tab="publish">待发布 <span class="badge" id="b-publish"></span></button>
+    <button data-tab="recipes">配方</button>
+    <button data-tab="motions">视频提示词</button>
+  </nav>
+  <span id="me"></span>
+</header>
+<div id="banner"></div>
+<main>
+  <section id="tab-generate" class="tab on">
+    <div class="panel">
+      <div class="row">
+        <label>配方 <select id="g-recipe"></select></label>
+        <label>数量 <input id="g-count" type="number" min="1" max="50" value="5"></label>
+        <label class="chk"><input id="g-auto" type="checkbox"> 出图后自动生成视频（不勾选则先审核图片）</label>
+      </div>
+      <div class="row">
+        <button id="g-preview">预览配方（不花额度）</button>
+        <button id="g-start" class="primary">开始生成</button>
+        <span id="g-msg" class="msg"></span>
+      </div>
+    </div>
+    <div id="g-out"></div>
+  </section>
+
+  <section id="tab-progress" class="tab">
+    <div class="panel">
+      <div id="p-counts" class="counts"></div>
+      <div class="row">
+        <button id="p-tick">立即推进一轮</button>
+        <span class="msg" id="p-msg"></span>
+      </div>
+      <p class="hint">后台每分钟自动推进一次：轮询 Muse 任务、下载结果、发起排队中的任务。页面不用一直开着。</p>
+    </div>
+    <h3>进行中 / 排队中</h3><div id="p-active" class="list"></div>
+    <h3>失败</h3><div id="p-failed" class="list"></div>
+    <h3>最近日志</h3><div id="p-logs" class="logs"></div>
+  </section>
+
+  <section id="tab-review" class="tab">
+    <h3>视频待审核 <small>通过后才会出现在“待发布”</small></h3><div id="r-video" class="grid"></div>
+    <h3>图片待审核 <small>满意再生成视频，省额度</small></h3><div id="r-image" class="grid"></div>
+  </section>
+
+  <section id="tab-publish" class="tab">
+    <p class="hint">下载视频和文案后到抖音手动发布（按平台要求声明 AI 生成内容），发完回来点“标记已发布”。</p>
+    <div id="u-list" class="grid"></div>
+    <details><summary>已发布</summary><div id="u-done" class="list"></div></details>
+  </section>
+
+  <section id="tab-recipes" class="tab">
+    <div class="split">
+      <div class="side">
+        <div id="c-list" class="list"></div>
+        <button id="c-new">新建配方</button>
+      </div>
+      <div class="main">
+        <textarea id="c-yaml" spellcheck="false"></textarea>
+        <div class="row">
+          <button id="c-save" class="primary">保存</button>
+          <button id="c-del">删除</button>
+          <span id="c-msg" class="msg"></span>
+        </div>
+        <p class="hint">写法同仓库 recipes/spring_street.yaml。分类名称与素材站一致（服装：春季/夏季/秋季/冬季/派对礼服/泳装…；场景：室内/城市/自然/历史奇幻/影棚）。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-motions" class="tab">
+    <div class="panel">
+      <div class="row">
+        <label>id <input id="m-id" placeholder="例如 hair_flip"></label>
+        <label>标签 <input id="m-tags" placeholder="站姿,城市 或 any"></label>
+        <label>权重 <input id="m-weight" type="number" value="1" min="0.1" step="0.1"></label>
+        <label>出处 <input id="m-source" placeholder="X / 抖音链接（可选）"></label>
+      </div>
+      <textarea id="m-text" rows="4" placeholder="Animate image_1: ... In exactly {aspect} aspect ratio."></textarea>
+      <div class="row">
+        <button id="m-save" class="primary">保存提示词</button>
+        <button id="m-import">从仓库导入缺少的配方和提示词</button>
+        <span id="m-msg" class="msg"></span>
+      </div>
+      <p class="hint">用 image_1 指代首帧图片；可用占位 {aspect} {pose} {scene} {costume}。标签填姿势或场景分类，any 表示通用。</p>
+    </div>
+    <div id="m-list" class="list"></div>
+  </section>
+</main>
+<dialog id="dlg"><pre id="dlg-body"></pre><form method="dialog"><button>关闭</button></form></dialog>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

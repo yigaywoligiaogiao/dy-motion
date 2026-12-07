@@ -1,0 +1,438 @@
+{
+ "cases": [
+  {
+   "name": "full_refs",
+   "aspect": "9:16",
+   "recipe": {
+    "name": "t1",
+    "character": "a young East Asian woman",
+    "style": "photorealistic street photo",
+    "slots": {
+     "portraits": {
+      "ref": true
+     },
+     "poses": {
+      "angle": "正面",
+      "ref": true
+     },
+     "costumes": {
+      "ref": true
+     },
+     "scenes": {},
+     "lights": {},
+     "expressions": {}
+    },
+    "caption": "春日穿搭｜{costumes} #穿搭 {scenes}{missing}"
+   },
+   "choose": {
+    "portraits": [
+     0,
+     null
+    ],
+    "poses": [
+     1,
+     0
+    ],
+    "costumes": [
+     2,
+     null
+    ],
+    "scenes": [
+     0,
+     null
+    ],
+    "lights": [
+     0,
+     null
+    ],
+    "expressions": [
+     1,
+     null
+    ]
+   },
+   "expected": {
+    "prompt": "photorealistic street photo. A single photo of a young East Asian woman.\nPerson: keep the face and identity of the person in image_1.\nPose: standing, both hands sweeping hair up, full body, solo, front view (match the exact body pose shown in image_2).\nOutfit: spring outfit, cream blouse, ribbon, ivory mini skirt, shorts, jacket, beige tights (match the outfit shown in image_3).\nSetting: a wide city street seen from the middle of a zebra crossing, the road completely empty of cars, bicycles and people, white crossing stripes running away from the camera to the far pavement, generic six-storey office and apartment buildings with plain facades lining the left and right sides, traffic lights on plain grey poles at the far corners, plain street trees along both pavements, a vanishing view of more generic buildings with no recognisable skyline, and an empty patch of crossing stripes in the centre about 4 metres from the camera.\nLighting: the sun just above the horizon at image-left, 5 degrees high, warm orange direct light raking across the subject from its right side, very long cast shadow stretching to image-right across the ground, cool blue sky fill on the shadow side.\nExpression: shouting in anger, the mouth wide open showing the teeth, the brows drawn down hard.\nUse the reference images only for what is stated above; keep one consistent person, photorealistic, no text, no watermark, no collage.\nIn exactly 9:16 aspect ratio.",
+    "refs": [
+     "https://posewear.pages.dev/r/m/f000fa12e8d.webp",
+     "https://posewear.pages.dev/p/i/full_single_P016_front.webp",
+     "https://posewear.pages.dev/c/i/SPR-0003.webp"
+    ],
+    "caption": "春日穿搭｜夹克 + 象牙白短裙裤 #穿搭 十字路口斑马线（白天）",
+    "key": "0eae649c00c0dea4",
+    "picks": {
+     "portraits": {
+      "set": "portraits",
+      "id": "f000fa12e8d",
+      "title": "长发 · 正脸",
+      "cat": null,
+      "angle": null,
+      "angle_name": null,
+      "en": "young Asian woman, long hair, front-facing head-and-shoulders portrait, plain light grey background, soft even lighting, consistent facial features, face reference",
+      "zh": "一位亚洲年轻女性，长发，正面半身肖像，浅灰纯色背景，柔和均匀的光线。作为人物面部参考，保持五官和脸型一致。",
+      "ref_url": "https://posewear.pages.dev/r/m/f000fa12e8d.webp",
+      "ref": true
+     },
+     "poses": {
+      "set": "poses",
+      "id": "full_single_P016",
+      "title": "站姿·双手撩发",
+      "cat": "站姿",
+      "angle": 0,
+      "angle_name": "正面",
+      "en": "standing, both hands sweeping hair up, full body, solo, front view",
+      "zh": "站姿·双手撩发，全身·标准，正面",
+      "ref_url": "https://posewear.pages.dev/p/i/full_single_P016_front.webp",
+      "ref": true
+     },
+     "costumes": {
+      "set": "costumes",
+      "id": "SPR-0003",
+      "title": "夹克 + 象牙白短裙裤",
+      "cat": "春季",
+      "angle": null,
+      "angle_name": null,
+      "en": "spring outfit, cream blouse, ribbon, ivory mini skirt, shorts, jacket, beige tights",
+      "zh": "内搭奶油色衬衫，外穿夹克，配象牙白短裙裤，腿上是米色连裤袜，蝴蝶结作点缀。",
+      "ref_url": "https://posewear.pages.dev/c/i/SPR-0003.webp",
+      "ref": true
+     },
+     "scenes": {
+      "set": "scenes",
+      "id": "E017",
+      "title": "十字路口斑马线（白天）",
+      "cat": "城市",
+      "angle": null,
+      "angle_name": null,
+      "en": "a wide city street seen from the middle of a zebra crossing, the road completely empty of cars, bicycles and people, white crossing stripes running away from the camera to the far pavement, generic six-storey office and apartment buildings with plain facades lining the left and right sides, traffic lights on plain grey poles at the far corners, plain street trees along both pavements, a vanishing view of more generic buildings with no recognisable skyline, and an empty patch of crossing stripes in the centre about 4 metres from the camera",
+      "zh": "十字路口斑马线（白天）",
+      "ref_url": "https://posewear.pages.dev/s/i/E017_above.webp",
+      "ref": false
+     },
+     "lights": {
+      "set": "lights",
+      "id": "L002",
+      "title": "日出侧光（标准）",
+      "cat": "时段",
+      "angle": null,
+      "angle_name": null,
+      "en": "the sun just above the horizon at image-left, 5 degrees high, warm orange direct light raking across the mannequin from its right side, very long cast shadow stretching to image-right across the ground, cool blue sky fill on the shadow side",
+      "zh": "日出侧光（标准）",
+      "ref_url": "https://posewear.pages.dev/l/i/L002_front.webp",
+      "ref": false
+     },
+     "expressions": {
+      "set": "expressions",
+      "id": "angry-025",
+      "title": "怒吼",
+      "cat": "愤怒",
+      "angle": null,
+      "angle_name": null,
+      "en": "shouting in anger, the mouth wide open showing the teeth, the brows drawn down hard",
+      "zh": "愤怒地喊叫，嘴张大露出牙齿，眉毛用力压低",
+      "ref_url": "https://posewear.pages.dev/e/i/angry-025_front.webp",
+      "ref": false
+     }
+    }
+   }
+  },
+  {
+   "name": "no_refs_side_angle_extra",
+   "aspect": "3:4",
+   "recipe": {
+    "name": "t2",
+    "extra": "Soft film grain.",
+    "slots": {
+     "poses": {},
+     "costumes": {},
+     "lights": {}
+    },
+    "caption": ""
+   },
+   "choose": {
+    "poses": [
+     2,
+     3
+    ],
+    "costumes": [
+     4,
+     null
+    ],
+    "lights": [
+     2,
+     null
+    ]
+   },
+   "expected": {
+    "prompt": "photorealistic photo, high detail, natural skin texture. A single photo of a young woman.\nPose: sitting leaning back, one knee raised, full body, solo, side view.\nOutfit: summer outfit, brown knit camisole, midi dress, black shirt, jacket, sandals, bag.\nLighting: mid-afternoon sun 30 degrees high from image-right and slightly behind the subject, warm-neutral light about 4800 K, the subject's left edge lit and most of the front in soft shadow, shadow falling forward toward the camera and to image-left.\nSoft film grain.\nIn exactly 3:4 aspect ratio.",
+    "refs": [],
+    "caption": "",
+    "key": "ae6d999a65528956",
+    "picks": {
+     "poses": {
+      "set": "poses",
+      "id": "full_single_P001",
+      "title": "后仰坐·单膝立起",
+      "cat": "坐姿",
+      "angle": 3,
+      "angle_name": "侧面",
+      "en": "sitting leaning back, one knee raised, full body, solo, side view",
+      "zh": "后仰坐·单膝立起，全身·标准，侧面",
+      "ref_url": "https://posewear.pages.dev/p/i/full_single_P001_side.webp",
+      "ref": false
+     },
+     "costumes": {
+      "set": "costumes",
+      "id": "SUM-0163",
+      "title": "中长连衣裙 + 夹克",
+      "cat": "夏季",
+      "angle": null,
+      "angle_name": null,
+      "en": "summer outfit, brown knit camisole, midi dress, black shirt, jacket, sandals, bag",
+      "zh": "穿中长连衣裙，内搭棕色针织吊带与黑色衬衣，外披夹克，穿凉鞋，再加手提包。",
+      "ref_url": "https://posewear.pages.dev/c/i/SUM-0163.webp",
+      "ref": false
+     },
+     "lights": {
+      "set": "lights",
+      "id": "L005",
+      "title": "午后侧光（标准）",
+      "cat": "时段",
+      "angle": null,
+      "angle_name": null,
+      "en": "mid-afternoon sun 30 degrees high from image-right and slightly behind the mannequin, warm-neutral light about 4800 K, the mannequin's left edge lit and most of the front in soft shadow, shadow falling forward toward the camera and to image-left",
+      "zh": "午后侧光（标准）",
+      "ref_url": "https://posewear.pages.dev/l/i/L005_front.webp",
+      "ref": false
+     }
+    }
+   }
+  },
+  {
+   "name": "scene_ref_and_light_ref",
+   "aspect": "9:16",
+   "recipe": {
+    "name": "t3",
+    "slots": {
+     "costumes": {
+      "ref": true
+     },
+     "scenes": {
+      "ref": true
+     },
+     "lights": {
+      "ref": true
+     },
+     "portraits": {
+      "ref": true
+     }
+    },
+    "caption": "{portraits}"
+   },
+   "choose": {
+    "costumes": [
+     0,
+     null
+    ],
+    "scenes": [
+     2,
+     null
+    ],
+    "lights": [
+     1,
+     null
+    ],
+    "portraits": [
+     4,
+     null
+    ]
+   },
+   "expected": {
+    "prompt": "photorealistic photo, high detail, natural skin texture. A single photo of a young woman.\nOutfit: spring outfit, ivory frill knit denim mini skirt, coat, socks, white sneakers (match the outfit shown in image_1).\nSetting: a temperate mixed forest of tall beech and oak trees, a packed-earth footpath about two metres wide running straight from the camera into the far distance, thick trunks and green undergrowth of ferns along the left and right edges, the canopy closing overhead with gaps of sky, the path fading into green depth far ahead, and a clear walkable stretch of bare earth path in the centre about 4 metres from the camera (match the location shown in image_2).\nLighting: midday sun almost straight overhead, hard white light, short dark shadow pooled directly under the subject's feet, deep shadows under the head's brow line, chin and arms, bright top of the head and shoulders, about 5500 K (match the lighting shown in image_3).\nPerson: keep the face and identity of the person in image_4.\nUse the reference images only for what is stated above; keep one consistent person, photorealistic, no text, no watermark, no collage.\nIn exactly 9:16 aspect ratio.",
+    "refs": [
+     "https://posewear.pages.dev/c/i/SPR-0001.webp",
+     "https://posewear.pages.dev/s/i/E029_above.webp",
+     "https://posewear.pages.dev/l/i/L004_front.webp",
+     "https://posewear.pages.dev/r/m/f009cba9893.webp"
+    ],
+    "caption": "收腰短发（后颈留长·空气刘海）",
+    "key": "7cdc587f7a649ec8",
+    "picks": {
+     "costumes": {
+      "set": "costumes",
+      "id": "SPR-0001",
+      "title": "大衣 + 荷叶边针织牛仔短裙",
+      "cat": "春季",
+      "angle": null,
+      "angle_name": null,
+      "en": "spring outfit, ivory frill knit denim mini skirt, coat, socks, white sneakers",
+      "zh": "外穿大衣，下身配象牙白荷叶边针织牛仔短裙，配袜子，脚踩白色运动鞋。",
+      "ref_url": "https://posewear.pages.dev/c/i/SPR-0001.webp",
+      "ref": true
+     },
+     "scenes": {
+      "set": "scenes",
+      "id": "E029",
+      "title": "林间小路（夏日）",
+      "cat": "自然",
+      "angle": null,
+      "angle_name": null,
+      "en": "a temperate mixed forest of tall beech and oak trees, a packed-earth footpath about two metres wide running straight from the camera into the far distance, thick trunks and green undergrowth of ferns along the left and right edges, the canopy closing overhead with gaps of sky, the path fading into green depth far ahead, and a clear walkable stretch of bare earth path in the centre about 4 metres from the camera",
+      "zh": "林间小路（夏日）",
+      "ref_url": "https://posewear.pages.dev/s/i/E029_above.webp",
+      "ref": true
+     },
+     "lights": {
+      "set": "lights",
+      "id": "L004",
+      "title": "正午顶光（标准）",
+      "cat": "时段",
+      "angle": null,
+      "angle_name": null,
+      "en": "midday sun almost straight overhead, hard white light, short dark shadow pooled directly under the mannequin's feet, deep shadows under the head's brow line, chin and arms, bright top of the head and shoulders, about 5500 K",
+      "zh": "正午顶光（标准）",
+      "ref_url": "https://posewear.pages.dev/l/i/L004_front.webp",
+      "ref": true
+     },
+     "portraits": {
+      "set": "portraits",
+      "id": "f009cba9893",
+      "title": "收腰短发（后颈留长·空气刘海）",
+      "cat": null,
+      "angle": null,
+      "angle_name": null,
+      "en": "young Asian woman, short hair, layered short hair with longer nape, see-through bangs, front-facing head-and-shoulders portrait, plain light grey background, soft even lighting, consistent facial features, face reference",
+      "zh": "一位亚洲年轻女性，短发，收腰短发（后颈留长·空气刘海），正面半身肖像，浅灰纯色背景，柔和均匀的光线。作为人物面部参考，保持五官和脸型一致。",
+      "ref_url": "https://posewear.pages.dev/r/m/f009cba9893.webp",
+      "ref": true
+     }
+    }
+   }
+  }
+ ],
+ "angles": [
+  {
+   "set": "poses",
+   "idx": 0,
+   "want": "正面",
+   "expected": 0
+  },
+  {
+   "set": "poses",
+   "idx": 0,
+   "want": "side view",
+   "expected": 3
+  },
+  {
+   "set": "poses",
+   "idx": 0,
+   "want": "不存在的视角",
+   "expected": 0
+  },
+  {
+   "set": "poses",
+   "idx": 0,
+   "want": 1,
+   "expected": 1
+  },
+  {
+   "set": "poses",
+   "idx": 0,
+   "want": 99,
+   "expected": 0
+  },
+  {
+   "set": "poses",
+   "idx": 1,
+   "want": "正面",
+   "expected": 0
+  },
+  {
+   "set": "poses",
+   "idx": 1,
+   "want": "side view",
+   "expected": 3
+  },
+  {
+   "set": "poses",
+   "idx": 1,
+   "want": "不存在的视角",
+   "expected": 0
+  },
+  {
+   "set": "poses",
+   "idx": 1,
+   "want": 1,
+   "expected": 1
+  },
+  {
+   "set": "poses",
+   "idx": 1,
+   "want": 99,
+   "expected": 0
+  },
+  {
+   "set": "poses",
+   "idx": 2,
+   "want": "正面",
+   "expected": 0
+  },
+  {
+   "set": "poses",
+   "idx": 2,
+   "want": "side view",
+   "expected": 3
+  },
+  {
+   "set": "poses",
+   "idx": 2,
+   "want": "不存在的视角",
+   "expected": 0
+  },
+  {
+   "set": "poses",
+   "idx": 2,
+   "want": 1,
+   "expected": 1
+  },
+  {
+   "set": "poses",
+   "idx": 2,
+   "want": 99,
+   "expected": 0
+  },
+  {
+   "set": "poses",
+   "idx": 3,
+   "want": "正面",
+   "expected": 0
+  },
+  {
+   "set": "poses",
+   "idx": 3,
+   "want": "side view",
+   "expected": 3
+  },
+  {
+   "set": "poses",
+   "idx": 3,
+   "want": "不存在的视角",
+   "expected": 0
+  },
+  {
+   "set": "poses",
+   "idx": 3,
+   "want": 1,
+   "expected": 1
+  },
+  {
+   "set": "poses",
+   "idx": 3,
+   "want": 99,
+   "expected": 0
+  }
+ ],
+ "angled": [
+  "depths",
+  "poses"
+ ]
+}
