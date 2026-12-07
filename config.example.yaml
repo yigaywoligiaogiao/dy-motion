@@ -1,0 +1,27 @@
+# 复制为 config.yaml 后按需修改（dym init 会自动复制）
+
+data_dir: data          # 素材缓存与数据库
+output_dir: output      # 生成的图片 / 视频 / 审核页
+
+library:
+  # 素材 JSON 的来源站点
+  data_site: https://wearpose.karbutack.com/
+  # 参考图（中图）站点与原图图床，与网站本身的取图逻辑一致
+  ref_site: https://posewear.pages.dev/
+  asset_host: https://pwimg.0vo.pro/
+  sets: [poses, costumes, scenes, hair, expressions, lights, portraits, props]
+
+image:
+  provider: useapi_muse
+  aspect_ratio: "9:16"
+
+video:
+  provider: useapi_muse
+  aspect_ratio: "9:16"
+  motion_library: prompts/motion.yaml
+
+providers:
+  useapi_muse:
+    base_url: https://api.useapi.net/v1/muse
+    job_timeout: 900      # 单个任务最长等待秒数
+    poll_interval: 10     # 轮询间隔秒数
